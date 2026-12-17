@@ -6,12 +6,12 @@ Powered by Google Gemini + LangGraph ReAct.
 import os
 import uuid
 
-import streamlit as st
 from dotenv import load_dotenv
 
-from agent import build_agent, run_agent
+load_dotenv(override=True)  # must run before any langchain imports
 
-load_dotenv(override=True)
+import streamlit as st
+from agent import build_agent, run_agent
 
 # ---------------------------------------------------------------------------
 # Page config
